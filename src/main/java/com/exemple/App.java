@@ -1,7 +1,7 @@
 package com.exemple;
 
 /**
- * Hello world!
+ // Test du declenchement automatique Poll SCM
  */
 public class App {
     public static void main(String[] args) {
